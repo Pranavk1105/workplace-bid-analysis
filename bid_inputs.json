@@ -1,0 +1,8 @@
+{
+  "sites": [
+    {"city": "Bengaluru", "headcount": 120, "baseline_attendance_pct": 60, "addendum_attendance_pct": 75},
+    {"city": "Pune", "headcount": 90, "baseline_attendance_pct": 70, "addendum_attendance_pct": 70}
+  ],
+  "coverage": {"seats_per_planner": 80},
+  "rates_inr_per_month": {"seat": 2000, "planner": 80000}
+}
